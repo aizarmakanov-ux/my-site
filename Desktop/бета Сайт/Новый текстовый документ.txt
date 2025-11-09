@@ -1,0 +1,40 @@
+
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>edu.net — Анонимное сообщество</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>edu.net</h1>
+    <p>Анонимное студенческое сообщество твоего колледжа 💬</p>
+  </header>
+
+  <main>
+    <section id="new-post">
+      <textarea id="postText" placeholder="Поделись мнением, ошибкой или опытом..." rows="4"></textarea>
+      <button id="sendBtn">Опубликовать</button>
+    </section>
+
+    <section id="posts">
+      <h2>Последние посты</h2>
+      <div id="postList"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 edu.net — анонимное сообщество студентов</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
